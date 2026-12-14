@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红杏入口在线看_在线看网页在线看_红杏入口高清免费观看</title>
+<meta name="description" content="红杏入口在线看提供在线看网页在线看服务，无需下载即可畅享高清影视内容，红杏入口聚合热门剧集与精选影片，支持多端流畅播放。">
+<meta name="keywords" content="红杏入口在线看,在线看网页在线看,红杏入口,高清在线观看,免费影视">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --main:#c2410c;
+  --main-deep:#9a3412;
+  --accent:#0f766e;
+  --accent-soft:#ccfbf1;
+  --ink:#1f2937;
+  --ink-soft:#4b5563;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --line:#e2e8f0;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,23,42,.08);
+  --shadow-hover:0 14px 34px rgba(15,23,42,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,1.05vw + 10px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.section{padding:clamp(38px,5vw,64px) 0}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.22rem)}
+p{color:var(--ink-soft)}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{
+  display:flex;align-items:center;gap:9px;
+  font-size:clamp(1.05rem,1.6vw,1.3rem);font-weight:800;
+  color:var(--main);letter-spacing:1px;white-space:nowrap;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:conic-gradient(from 90deg,var(--main),var(--accent),var(--main));
+  box-shadow:0 0 0 3px rgba(194,65,12,.14);
+}
+.logo small{
+  display:block;font-size:.62rem;color:var(--ink-soft);
+  font-weight:500;letter-spacing:2px;line-height:1;
+}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  padding:8px 13px;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:500;transition:color .2s,background .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--main);background:#fff1e9;outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--main)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(194,65,12,.20),transparent 62%),
+    radial-gradient(760px 360px at 92% 8%,rgba(15,118,110,.20),transparent 60%),
+    linear-gradient(160deg,#fff7f2 0%,#f2f7f8 60%,#eef4fb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,52px);
+  align-items:center;padding:clamp(38px,5.5vw,72px) 0;
+}
+.hero .badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid #ffd9c4;color:var(--main-deep);
+  padding:5px 14px;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 2px 10px rgba(194,65,12,.08);
+}
+.hero h1{margin:16px 0 14px;color:#12212f}
+.hero h1 em{font-style:normal;color:var(--main);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+  background:rgba(194,65,12,.16);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:1.02rem;max-width:56ch;color:#374151}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 24px;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(194,65,12,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--main-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,65,12,.34)}
+.btn-ghost{background:#fff;color:var(--accent);border-color:#bfe8e2}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--accent-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 50px rgba(15,23,42,.22);
+  border:5px solid #fff;
+}
+.hero-figure::after{
+  content:"";position:absolute;inset:auto -14px -14px 26px;height:60%;
+  background:linear-gradient(135deg,rgba(15,118,110,.22),rgba(194,65,12,.18));
+  border-radius:22px;z-index:-1;filter:blur(2px);
+}
+.hero-stats{display:flex;gap:clamp(16px,3vw,34px);margin-top:28px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.42rem;color:var(--main-deep);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#6b7280}
+
+/* ============ Section head ============ */
+.sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,34px)}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2.5px;
+  text-transform:uppercase;display:block;margin-bottom:6px;
+}
+.sec-head h2{color:#12212f;margin-bottom:10px}
+.sec-head p{font-size:.96rem}
+
+/* ============ Filter ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  margin-bottom:26px;background:var(--card);padding:14px;border-radius:var(--radius);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.search-wrap{position:relative;flex:1 1 230px}
+.search-wrap input{
+  width:100%;padding:11px 14px 11px 40px;border-radius:10px;
+  border:1px solid var(--line);background:#f8fafc;font-size:.94rem;color:var(--ink);
+  transition:border .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.14);background:#fff}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-50%);
+  color:#94a3b8;font-size:1.2rem;
+}
+.tag-btn{
+  padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-weight:500;
+}
+.tag-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tag-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.tag-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem;
+}
+.empty-tip.show{display:block}
+
+/* ============ Cards grid ============ */
+.grid{
+  display:grid;gap:clamp(16px,2.2vw,26px);
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7ddd9}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8eef4}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(15,118,110,.92);color:#fff;
+  font-size:.74rem;padding:3px 10px;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:1.03rem;color:#16242f}
+.card-body p{font-size:.87rem;line-height:1.65;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-top:10px;border-top:1px dashed var(--line);font-size:.8rem;color:#94a3b8;
+}
+.actions{display:flex;gap:8px}
+.act{
+  display:inline-flex;align-items:center;gap:5px;background:#f8fafc;border:1px solid var(--line);
+  border-radius:8px;padding:5px 10px;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  transition:.2s;font-weight:500;font-family:inherit;
+}
+.act:hover{border-color:var(--main);color:var(--main);background:#fff5ef}
+.act.on{background:#fff1e9;border-color:var(--main);color:var(--main-deep)}
+.act.on .heart-ico{color:var(--main)}
+.act.save.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.heart-ico{font-size:.9rem;line-height:1}
+
+/* ============ About split ============ */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;
+}
+.split img{border-radius:18px;box-shadow:var(--shadow);width:100%}
+.split h2{margin-bottom:12px;color:#12212f}
+.split p{margin-bottom:12px;font-size:.96rem}
+.checklist{display:grid;gap:10px;margin-top:16px}
+.checklist li{
+  display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;margin-top:3px;
+}
+
+/* ============ Steps ============ */
+.steps{
+  display:grid;gap:clamp(16px,2.4vw,24px);
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  counter-reset:step;
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px;box-shadow:var(--shadow);position:relative;
+  transition:transform .22s,box-shadow .22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.9rem;font-weight:800;line-height:1;
+  color:#e7eef7;margin-bottom:8px;letter-spacing:1px;
+}
+.step h3{color:var(--main-deep);margin-bottom:6px;font-size:1.04rem}
+.step p{font-size:.9rem}
+
+/* ============ FAQ ============ */
+.faq{max-width:880px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .2s}
+.faq-item:hover{box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:16px 18px;font-size:.98rem;font-weight:600;color:#16242f;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .ico{
+  flex:0 0 24px;height:24px;border-radius:50%;background:#f1f5f9;color:var(--accent);
+  display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--accent-soft)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 18px 18px;font-size:.92rem}
+
+/* ============ Banner / CTA ============ */
+.cta-band{
+  background:linear-gradient(125deg,#0f766e 0%,#115e59 45%,#9a3412 100%);
+  border-radius:20px;color:#fff;padding:clamp(28px,4vw,50px);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;
+  border-radius:50%;background:rgba(255,255,255,.10);
+}
+.cta-band h2{color:#fff;margin-bottom:8px}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.96rem;max-width:52ch}
+.cta-band .btn-light{
+  background:#fff;color:var(--main-deep);border:0;position:relative;z-index:2;
+}
+.cta-band .btn-light:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22)}
+
+/* ============ Footer ============ */
+.site-footer{background:#12212f;color:#cbd5e1;padding:48px 0 24px;margin-top:10px}
+.footer-grid{
+  display:grid;gap:30px;grid-template-columns:1.4fr 1fr 1fr;
+  padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px;letter-spacing:1px}
+.site-footer p,.site-footer a{font-size:.88rem;color:#94a3b8;line-height:2}
+.site-footer a:hover{color:#fff}
+.footer-links{display:grid;gap:2px}
+.footer-logo{font-size:1.15rem;font-weight:800;color:#fff;letter-spacing:1px;margin-bottom:10px}
+.footer-bottom{padding-top:20px;font-size:.8rem;color:#64748b;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* ============ Toast / Modal ============ */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#12212f;color:#fff;padding:11px 22px;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:20px;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:none}}
+.modal h3{color:#12212f;margin-bottom:10px}
+.modal p{font-size:.92rem;margin-bottom:14px}
+.modal .field{margin-bottom:12px}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:5px;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.92rem;background:#f8fafc;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.14);background:#fff}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.modal-close{
+  position:absolute;top:14px;right:16px;border:0;background:#f1f5f9;width:32px;height:32px;
+  border-radius:50%;cursor:pointer;font-size:1rem;color:#64748b;
+}
+.modal-wrap{position:relative}
+
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:48px;height:48px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 10px 24px rgba(194,65,12,.4);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{background:var(--main-deep)}
+.back-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .hero-figure{order:-1;max-width:620px}
+  .hero-figure::after{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:64px;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:10px 4vw 16px;
+    border-bottom:1px solid var(--line);box-shadow:0 16px 24px rgba(15,23,42,.08);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:8px;font-size:.98rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+  .cta-band{flex-direction:column;align-items:flex-start}
+  .hero-stats{gap:20px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+}
+@media (max-width:480px){
+  .container{width:94%}
+  .grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{flex-direction:column}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:8px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo" aria-label="红杏入口在线看 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>红杏入口在线看<small>ONLINE VIEW</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#library">片库精选</a>
+      <a href="#guide">观看指南</a>
+      <a href="#trust">平台说明</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">◆ 在线看网页在线看 · 打开即播</span>
+        <h1>红杏入口在线看，把<em>高清影视</em>装进每一次打开网页的瞬间</h1>
+        <p class="hero-lead">
+          红杏入口在线看专注网页端的轻量观影体验，无需安装额外程序，打开浏览器即可进入片库。
+          我们把在线看网页在线看做得更简单：分类清晰、播放顺畅、界面克制，让你把注意力留给内容本身。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库精选 →</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3200+</strong><span>精选片目</span></div>
+          <div><strong>12</strong><span>内容分类</span></div>
+          <div><strong>4K</strong><span>高清画质支持</span></div>
+          <div><strong>24h</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70"
+             alt="红杏入口在线看网页端高清观影界面示意" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 片库精选 -->
+  <section class="section" id="library">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2>片库精选：红杏入口在线看的内容分区</h2>
+        <p>从剧情长片到纪录片，从家庭共赏到深夜独享，红杏入口在线看按观看场景整理片目。你可以用下方筛选快速定位，也可以直接搜索片名关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索片名、类型或关键词" aria-label="搜索片库内容">
+        </div>
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="剧情">剧情</button>
+        <button class="tag-btn" data-tag="纪录">纪录</button>
+        <button class="tag-btn" data-tag="家庭">家庭</button>
+        <button class="tag-btn" data-tag="悬疑">悬疑</button>
+        <button class="tag-btn" data-tag="人文">人文</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看剧情长片片目封面" loading="lazy" width="600" height="338">
+            <span class="card-tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>小城四季的缓慢叙事，把三代人的选择放进同一张餐桌。适合在安静的夜里完整看完。</p>
+            <div class="card-meta">
+              <span>128 分钟 · 高清</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">268</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看自然纪录片画面" loading="lazy" width="600" height="338">
+            <span class="card-tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>跟随摄影团队走过海岸线与山谷，记录四季更替里最普通的劳作与守候。</p>
+            <div class="card-meta">
+              <span>6 集 · 4K</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">412</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看家庭共赏影片场景" loading="lazy" width="600" height="338">
+            <span class="card-tag">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>周末放映厅</h3>
+            <p>为家庭观影准备的温和片单，节奏舒缓、语言干净，适合与长辈和孩子一起打开。</p>
+            <div class="card-meta">
+              <span>96 分钟 · 高清</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">173</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看悬疑剧集氛围画面" loading="lazy" width="600" height="338">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>回声档案</h3>
+            <p>一桩被搁置多年的旧案，因为一段录音重新浮出水面，线索在城市的角落里层层展开。</p>
+            <div class="card-meta">
+              <span>10 集 · 高清</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">531</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看人文访谈节目录制现场" loading="lazy" width="600" height="338">
+            <span class="card-tag">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人的下午</h3>
+            <p>走访木作、漆器与织造的工坊，用一下午的时间听手艺人讲他们与工具相处的故事。</p>
+            <div class="card-meta">
+              <span>8 集 · 高清</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">207</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=60" alt="红杏入口在线看都市剧情片海边画面" loading="lazy" width="600" height="338">
+            <span class="card-tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐来信</h3>
+            <p>一封迟到十年的信，让两个久未联系的朋友重新坐在同一片海边，把旧事说完。</p>
+            <div class="card-meta">
+              <span>112 分钟 · 4K</span>
+              <div class="actions">
+                <button class="act like" type="button" aria-pressed="false"><span class="heart-ico">♡</span><span class="num">389</span></button>
+                <button class="act save" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片目，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="section" id="guide" style="background:linear-gradient(180deg,#ffffff,#f2f7f8);">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>在线看网页在线看的三步流程</h2>
+        <p>红杏入口在线看把播放路径压缩到最短：打开、选择、观看。没有多余步骤，也不需要安装任何插件。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开网页入口</h3>
+          <p>在任意现代浏览器中访问红杏入口在线看，首页会自动加载推荐片单与分类导航，适配手机与桌面端。</p>
+        </div>
+        <div class="step">
+          <h3>挑选片目</h3>
+          <p>通过分类标签或搜索框定位想看的内容。片目页会给出时长、画质与简介，帮助你快速决策。</p>
+        </div>
+        <div class="step">
+          <h3>直接播放</h3>
+          <p>点击播放按钮即可在线看网页在线看，播放器支持进度记忆与清晰度切换，网络波动时自动降级。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台说明 -->
+  <section class="section" id="trust">
+    <div class="container split">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2.5px;">About</span>
+        <h2>关于红杏入口在线看</h2>
+        <p>红杏入口在线看是一个以网页为载体的观影入口，我们把精力放在三件事上：稳定的播放链路、克制的界面设计、清晰的内容分区。相比需要下载客户端的方案，网页端更轻，也更适合在碎片时间里打开。</p>
+        <p>在线看网页在线看的核心体验是"不打断"。因此我们在播放器上做了取舍：默认隐藏冗余控件，保留进度、音量与清晰度三个最常用的功能，让画面成为主角。</p>
+        <ul class="checklist">
+          <li>播放器自适应屏幕，手机横屏自动铺满</li>
+          <li>片目信息统一标注时长、画质与分类</li>
+          <li>支持收藏与点赞，片单可随时找回</li>
+          <li>页面轻量加载，弱网环境优先保证首帧</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=65" alt="红杏入口在线看播放器界面与片单展示" loading="lazy" width="800" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 内容解析 -->
+  <section class="section" style="background:#eef4fb;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2>为什么越来越多人选择网页端在线看</h2>
+        <p>观看习惯正在变化：从固定客厅走向通勤路上、午休间隙与睡前十分钟。红杏入口在线看正是为这种碎片化场景设计的入口形态。</p>
+      </div>
+      <div class="grid">
+        <article class="card" data-tag="解析">
+          <div class="card-body">
+            <h3>不用安装，打开即用</h3>
+            <p>网页端最大的优势是低门槛。换设备、借电脑、用平板，只要打开浏览器输入地址，红杏入口在线看就能直接使用，不需要同步账号与安装包。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="解析">
+          <div class="card-body">
+            <h3>片单结构更清楚</h3>
+            <p>我们把片目按观看场景而非简单字母排序，剧情、纪录、家庭、悬疑、人文五个方向覆盖大多数日常需求，减少在片库里反复滑动的时间。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="解析">
+          <div class="card-body">
+            <h3>画质与流畅的平衡</h3>
+            <p>在线看网页在线看会根据当前网络状况自动选择清晰度，优先保证播放连续，再逐步提升画质，避免频繁缓冲打断观看节奏。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="解析">
+          <div class="card-body">
+            <h3>信息透明，选择更省心</h3>
+            <p>每个片目都给出时长、画质与内容简介，点开前就能判断是否适合当下观看，这一点在家庭共赏场景里尤其重要。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动 / 加入 -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把你的片单推荐给更多人</h2>
+          <p>红杏入口在线看长期开放内容共建入口。如果你熟悉某一类影片，愿意写下自己的观看笔记与推荐理由，欢迎提交给我们。被采纳的推荐会出现在片库精选位。</p>
+        </div>
+        <button class="btn btn-light" id="joinBtn" type="button">填写推荐投稿</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;max-width:700px;">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于红杏入口在线看的常见疑问，集中在播放方式、画质与收藏功能上。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">红杏入口在线看需要注册账号吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>基础观看不需要注册。点赞与收藏功能会在本地记下你的选择，刷新页面后仍会保留；如果你更换设备，记录不会自动同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在线看网页在线看支持哪些浏览器？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主流的现代浏览器均可正常使用，包括 Chrome、Edge、Safari 与 Firefox 的近期版本。建议保持浏览器更新，以获得更好的播放兼容性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放卡顿应该如何调整？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会根据网络自动调整清晰度。如果仍然卡顿，可以手动切换到较低清晰度，或暂停一段时间让缓冲完成，再恢复播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的片目在哪里查看？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片库中点击卡片右下角的收藏按钮即可切换状态。已被收藏的片目会在当前浏览器中保持标记，方便你下次回到片库时快速辨认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何推荐片目或反馈问题？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面中的推荐投稿入口提交片单建议，或使用底部的反馈渠道说明遇到的问题。我们会定期整理并更新片库内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">红杏入口在线看</div>
+        <p>以网页为载体的轻量观影入口，专注在线看网页在线看的顺畅体验。片库持续更新，界面保持克制，把注意力还给内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <div class="footer-links">
+          <a href="#home">首页</a>
+          <a href="#library">片库精选</a>
+          <a href="#guide">观看指南</a>
+          <a href="#trust">平台说明</a>
+          <a href="#faq">常见问题</a>
+        </div>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <div class="footer-links">
+          <a href="#library">剧情长片</a>
+          <a href="#library">自然纪录</a>
+          <a href="#library">家庭共赏</a>
+          <a href="#library">悬疑剧集</a>
+          <a href="#library">人文访谈</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红杏入口在线看 · 内容仅供展示与交流</span>
+      <span>在线看网页在线看 · 高清流畅 · 多端适配</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-wrap">
+    <div class="modal">
+      <button class="modal-close" id="joinClose" aria-label="关闭投稿窗口">✕</button>
+      <h3 id="joinTitle">推荐投稿</h3>
+      <p>告诉我们你想推荐的片目与推荐理由，我们会认真阅读每一条投稿。</p>
+      <div class="field">
+        <label for="joinName">你的称呼</label>
+        <input type="text" id="joinName" placeholder="例如：小南">
+      </div>
+      <div class="field">
+        <label for="joinFilm">推荐片名</label>
+        <input type="text" id="joinFilm" placeholder="填写片名或类型关键词">
+      </div>
+      <div class="field">
+        <label for="joinReason">推荐理由</label>
+        <textarea id="joinReason" rows="4" placeholder="用一两句话说说推荐理由"></textarea>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" id="joinCancel" type="button">取消</button>
+        <button class="btn btn-primary" id="joinSubmit" type="button">提交推荐</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var cards = grid.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    var saveBtn = e.target.closest('.act.save');
+
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var heart = likeBtn.querySelector('.heart-ico');
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      n = on ? n + 1 : Math.max(0, n - 1);
+      numEl.textContent = n;
+      heart.textContent = on ? '♥' : '♡';
+      if(on) showToast('已点赞，感谢你的喜欢');
+      return;
+    }
+
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('on');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，下次打开仍可辨认' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        var oa = other.querySelector('.faq-a');
+        var oq = other.querySelector('.faq-q');
+        oa.style.maxHeight = '0px';
+        oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var joinModal = document.getElementById('joinModal');
+  var joinBtn = document.getElementById('joinBtn');
+  var joinClose = document.getElementById('joinClose');
+  var joinCancel = document.getElementById('joinCancel');
+  var joinSubmit = document.getElementById('joinSubmit');
+
+  function openModal(){ joinModal.classList.add('show'); }
+  function closeModal(){ joinModal.classList.remove('show'); }
+
+  joinBtn.addEventListener('click', openModal);
+  joinClose.addEventListener('click', closeModal);
+  joinCancel.addEventListener('click', closeModal);
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('show')) closeModal();
+  });
+
+  joinSubmit.addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var film = document.getElementById('joinFilm').value.trim();
+    if(!name || !film){
+      showToast('请先填写称呼与推荐片名');
+      return;
+    }
+    closeModal();
+    showToast('推荐已收到，感谢你的投稿');
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinFilm').value = '';
+    document.getElementById('joinReason').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, { passive: true });
+
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "红杏入口在线看",
+  "url": "https://www.example.com/",
+  "description": "红杏入口在线看提供在线看网页在线看服务，网页端高清观影入口，覆盖剧情、纪录、家庭、悬疑与人文内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Brand",
+    "name": "红杏入口在线看",
+    "slogan": "打开即播的高清影视入口"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
